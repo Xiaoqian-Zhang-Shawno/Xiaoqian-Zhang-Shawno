@@ -25,15 +25,15 @@ A review of technical progress and clinical translation in breast cancer imaging
 
 ## Selected software&nbsp;<img align="middle" src="assets/jojo-josuke.svg" width="32" height="40" alt="">
 
-<!-- Star badges read GitHub counts via Shields.io; image caches may delay updates. -->
+<!-- Star counts are refreshed by .github/workflows/update-stars.yml. -->
 
-<img src="assets/badges/repo.svg" width="39" height="20" align="texttop" alt="Repo"> **— [JoFoundry](https://github.com/Xiaoqian-Zhang-Shawno/JoFoundry)**&nbsp;<a href="https://github.com/Xiaoqian-Zhang-Shawno/JoFoundry/stargazers"><img src="https://img.shields.io/github/stars/Xiaoqian-Zhang-Shawno/JoFoundry?style=flat-square&amp;label=%E2%98%85&amp;labelColor=174B53&amp;color=174B53" height="20" align="texttop" alt="JoFoundry GitHub stars"></a>  
+<img src="assets/badges/repo.svg" width="39" height="20" align="texttop" alt="Repo"> **— [JoFoundry](https://github.com/Xiaoqian-Zhang-Shawno/JoFoundry)**&nbsp;[★&nbsp;0](https://github.com/Xiaoqian-Zhang-Shawno/JoFoundry/stargazers)  
 Local multi-model research workspace with staged evidence review, resumable goals, and bilingual manuscript drafts.
 
-<img src="assets/badges/repo.svg" width="39" height="20" align="texttop" alt="Repo"> **— [Notion&nbsp;Research&nbsp;Digest](https://github.com/Xiaoqian-Zhang-Shawno/notion-monthly-research)**&nbsp;<a href="https://github.com/Xiaoqian-Zhang-Shawno/notion-monthly-research/stargazers"><img src="https://img.shields.io/github/stars/Xiaoqian-Zhang-Shawno/notion-monthly-research?style=flat-square&amp;label=%E2%98%85&amp;labelColor=174B53&amp;color=174B53" height="20" align="texttop" alt="notion-monthly-research GitHub stars"></a>  
+<img src="assets/badges/repo.svg" width="39" height="20" align="texttop" alt="Repo"> **— [Notion&nbsp;Research&nbsp;Digest](https://github.com/Xiaoqian-Zhang-Shawno/notion-monthly-research)**&nbsp;[★&nbsp;4](https://github.com/Xiaoqian-Zhang-Shawno/notion-monthly-research/stargazers)  
 Collects arXiv papers and turns them into a recurring literature digest in Notion.
 
-<img src="assets/badges/repo.svg" width="39" height="20" align="texttop" alt="Repo"> **— [BetDogEye](https://github.com/Xiaoqian-Zhang-Shawno/BetDogEye)**&nbsp;<a href="https://github.com/Xiaoqian-Zhang-Shawno/BetDogEye/stargazers"><img src="https://img.shields.io/github/stars/Xiaoqian-Zhang-Shawno/BetDogEye?style=flat-square&amp;label=%E2%98%85&amp;labelColor=174B53&amp;color=174B53" height="20" align="texttop" alt="BetDogEye GitHub stars"></a>  
+<img src="assets/badges/repo.svg" width="39" height="20" align="texttop" alt="Repo"> **— [BetDogEye](https://github.com/Xiaoqian-Zhang-Shawno/BetDogEye)**&nbsp;[★&nbsp;1](https://github.com/Xiaoqian-Zhang-Shawno/BetDogEye/stargazers)  
 Local web app for tracking sports bets and visualizing portfolio risk.
 
 [All software projects](RESEARCH_SOFTWARE.md)

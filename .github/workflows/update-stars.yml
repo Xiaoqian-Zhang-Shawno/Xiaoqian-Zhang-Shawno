@@ -1,0 +1,54 @@
+name: Update profile stars
+
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+      - .github/workflows/update-stars.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-star-counts
+  cancel-in-progress: false
+
+jobs:
+  update-stars:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Refresh plain-text star links
+        uses: actions/github-script@f28e40c7f34bde8b3046d885e986cb6290c5673b # v7
+        with:
+          script: |
+            const { owner, repo } = context.repo;
+            const branch = context.payload.repository.default_branch;
+            const path = "README.md";
+            const { data: file } = await github.rest.repos.getContent({ owner, repo, path, ref: branch });
+            const original = Buffer.from(file.content, "base64").toString("utf8");
+            const pattern = /\[★&nbsp;\d+\]\(https:\/\/github\.com\/([A-Za-z0-9_.-]+)\/([A-Za-z0-9_.-]+)\/stargazers\)/g;
+            const links = [...original.matchAll(pattern)];
+            if (!links.length) throw new Error("No star links found in README.md.");
+            let updated = original;
+            for (const [link, projectOwner, projectRepo] of links) {
+              const { data } = await github.rest.repos.get({ owner: projectOwner, repo: projectRepo });
+              const count = data.stargazers_count;
+              if (!Number.isSafeInteger(count) || count < 0) throw new Error("Invalid star count.");
+              updated = updated.replace(link, link.replace(/★&nbsp;\d+/, "★&nbsp;" + count));
+              core.info(projectRepo + ": " + count + " stars");
+            }
+            if (updated === original) {
+              core.info("Star counts are already current.");
+              return;
+            }
+            // The file SHA prevents overwriting a README edited while this run was fetching counts.
+            await github.rest.repos.createOrUpdateFileContents({
+              owner, repo, path, branch, sha: file.sha,
+              message: "docs: refresh repository star counts",
+              content: Buffer.from(updated).toString("base64")
+            });
