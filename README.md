@@ -21,6 +21,12 @@ Multi-order multiple instance learning for computational pathology.
 <img src="assets/badges/audt.svg" width="50" height="20" align="texttop" alt="AUDT (review)"> **— [Photoacoustic–ultrasound fusion](https://doi.org/10.26599/AUDT.2025.250103)** · Review · 2025  
 A review of technical progress and clinical translation in breast cancer imaging.
 
+**Preprint — [Exact Fits, Unstable Loops: Finite-Step Distribution Matching with Rebuilt Targets](https://arxiv.org/abs/2612.01025)** · 2026  
+Xiaoqian Zhang, Xing Zhang. Finite-step distribution matching in DriftSpread, examining how rebuilding targets changes covariance fitting and feedback stability.
+
+**Preprint — [CMED: Adaptive Fusion of Geometric and Learned Depth for Instrument-Scaled Endoscopy](https://arxiv.org/abs/2611.40751)** · 2026  
+Xiaoqian Zhang, Xing Zhang. Adaptive fusion of geometric reconstruction and learned depth, with instrument-based scale recovery for endoscopy.
+
 [All publications and author lists](https://xiaoqian-zhang-shawno.github.io/publications/)
 
 ## Selected software&nbsp;<img align="middle" src="assets/jojo-josuke.svg" width="32" height="40" alt="">
